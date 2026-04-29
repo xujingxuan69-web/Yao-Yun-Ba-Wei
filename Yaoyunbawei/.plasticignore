@@ -1,0 +1,8 @@
+# 引擎自动生成的临时文件
+/Temp/
+/Library/
+/obj/
+# 编辑器配置文件
+*.csproj
+*.sln
+*.user

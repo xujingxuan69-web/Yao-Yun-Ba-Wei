@@ -1,0 +1,4 @@
+repository "Yaoyunbawei@tj_walking6doom@cloud.cn"
+  path "/"
+    br "/main"
+    co "/main"

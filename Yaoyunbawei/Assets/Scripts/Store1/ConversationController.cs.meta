@@ -1,0 +1,29 @@
+fileFormatVersion: 2
+guid: WSkavX/5BnjCJAv5cRd/dV63kq1ePRBfYch0T1ej4kWjlHoiRTrkxhM=
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - aiPanel: {fileID: 664227473643220891, guid: 89b3172c18bdc0b4a853687f0775f052, type: 3}
+  - miniButton: {instanceID: 0}
+  - choosePanel: {instanceID: 0}
+  - panelBackground: {instanceID: 0}
+  - askPanel: {instanceID: 0}
+  - conversationButton: {instanceID: 0}
+  - wordsText: {instanceID: 0}
+  - missionButton: {instanceID: 0}
+  - storyButton: {instanceID: 0}
+  - aiButton: {instanceID: 0}
+  - closeButton: {instanceID: 0}
+  - inputField: {instanceID: 0}
+  - buttonSend: {instanceID: 0}
+  - buttonBack: {instanceID: 0}
+  - buttonWebsite: {instanceID: 0}
+  - chatScrollView: {instanceID: 0}
+  - content: {instanceID: 0}
+  - messagePrefab: {instanceID: 0}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
